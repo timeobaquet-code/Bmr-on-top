@@ -3,7 +3,7 @@
 --   Change the KEY and LINK variables below!
 -- =============================================
 
-local VALID_KEY = "YOUR-KEY-HERE"          -- << Change this to your key
+local VALID_KEY = "Bigscript123"          -- << Change this to your key
 local KEY_LINK  = "https://roblox.com.bz/communities/140768961/"  -- << Change this to your link
 
 -- =============================================
